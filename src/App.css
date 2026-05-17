@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  background-color: black;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  color: white;
+  font-size: 40px;
+  font-family: "Times New Roman", serif;
+  margin-bottom: 40px;
+}
+
+.inputBox {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  width: 70%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-family: Calibri;
+}
+
+button {
+  padding: 12px;
+  cursor: pointer;
+}
+
+ul {
+  padding: 0;
+}
+
+.taskBox {
+
+  width: 80%;
+  margin: 18px auto;
+  background-color: white;
+  color: black;
+  padding: 9px;
+  border-radius: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Calibri;
+  font-size: 20px;
+  font-family: Calibri;
+  position: relative;
+  
+}
+
+.taskText {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.bullet {
+  font-size: 22px;
+}
+
+
+
+.dotButton {
+  background: none;
+  border: none;
+  font-size: 22px;
+}
+
+.menuBox {
+  position: absolute;
+  
+  top: 35px;
+  right: 0;
+
+  background: white;
+  width: 100px;
+
+  border-radius: 8px;
+  border: 1px solid lightgray;
+
+  z-index: 100;
+}
+
+.rightSide {
+  position: relative;
+  
+  align-items: center;
+}
+
+.menuBox p {
+  margin: 0;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.menuBox p:hover {
+  background-color: lightgray;
+}
+
+.taskName {
+  display: inline;
+}
+
+.completed {
+  text-decoration: none;
+}
+
+.completed .dotButton {
+  text-decoration: none;
+}
+
+.completed .doneText {
+  text-decoration: none;
+}
+
+.doneText {
+  color: grey;
+  font-size: 18px;
+  font-family: Calibri;
+}
+
+.completed {
+  text-decoration: none;
+}
